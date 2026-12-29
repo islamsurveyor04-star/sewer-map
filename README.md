@@ -1,1 +1,32 @@
-IyDYrtix2YrYt9ipINi02KjZg9ipINin2YTYtdix2YEg2KfZhNi12K3ZigoK2YbYs9iu2Kkg2YXZhiDYqNix2YbYp9mF2Kwg2LHYs9mFINi02KjZg9ipINin2YTYtdix2YEg2YjYrdiz2KfYqCDZhdmG2KfYs9mK2Kgg2KfZhNmF2LfYp9io2YIg2YjYp9mE2YXZitmI2YTYjCDZhdix2YHZiNi52Kkg2LnZhNmJINit2LPYp9ioIEdpdEh1YiDYqNiq2KfYudmDLgoK2KfZhNix2KfYqNi3OiBodHRwczovL2lzbGFtc3VydmV5b3IwNC1zdGFyLmdpdGh1Yi5pby9zZXdlci1tYXAvCgojIyDYqti52K/ZitmEINin2YTYqNix2YbYp9mF2Kwg2YXZhiDYp9mE2YXZiNio2KfZitmECgoxLiDYp9mB2KrYrSBnaXRodWIuY29tINmF2YYg2YXYqti12YHYrSDYp9mE2YXZiNio2KfZitmEINmI2LPYrNmR2YQg2KfZhNiv2K7ZiNmEICjYqtmC2K/YsSDYqtiv2K7ZhCDYqNit2LPYp9ioINis2YjYrNmEIGlzbGFtc3VydmV5b3IwNEBnbWFpbC5jb20pLgoyLiDYp9mB2KrYrSDYp9mE2LHZitio2YggYHNld2VyLW1hcGAuCjMuINin2LbYuti3INi52YTZiSDYp9iz2YUg2KfZhNmF2YTZgSDYp9mE2YTZiiDYudin2YrYsiDYqti52K/ZkdmE2YcgKNmF2KvZhNin2YsgYGluZGV4Lmh0bWxgINij2YggYGFwcC52NjEuanNgKS4KNC4g2KfYtti62Lcg2LnZhNin2YXYqSDYp9mE2YLZhNmFIOKcj++4jyDZgdmI2YIg2YrZhdmK2YYg2KfZhNmF2YTZgS4KNS4g2LnYr9mR2YTYjCDZiNio2LnYr9mH2Kcg2KfYtti62LcgYENvbW1pdCBjaGFuZ2VzYCAo2YXYsdipINmI2KfYrdiv2KnYjCDYudmE2YkgYG1haW5gKS4KNi4g2KfYs9iq2YbZiSDYr9mC2YrZgtip2Iwg2YjYqNi52K/Zh9inINin2LnZhdmEINiq2K3Yr9mK2Ksg2YTZhNi12YHYrdipINmI2KfZhNio2LHZhtin2YXYrCDZh9mK2KjZgtmJINio2KfZhNiq2LnYr9mK2YQg2KfZhNis2K/ZitivLiDZhNmIINmF2LjZh9ix2LTYjCDYp9mC2YHZhCDYp9mE2LXZgdit2Kkg2YjYp9mB2KrYrdmH2Kcg2KrYp9mG2YogKNin2YTZg9in2LQpLgoKIyMg2KfZhNmF2YTZgdin2KoKCnwg2KfZhNmF2YTZgSB8INmI2LjZitmB2KrZhyB8CnwtLS18LS0tfAp8IGBpbmRleC5odG1sYCB8INi02YPZhCDYp9mE2LXZgdit2Kkg2YjYp9mE2KPYstix2KfYsSB8CnwgYGFwcC52NjEuanNgIHwg2YPZiNivINin2YTYqNix2YbYp9mF2KwgKNin2YTYrdiz2KfYqNin2KrYjCDYp9mE2YXYt9in2KjZgtiMINin2YTZhdmI2KfYs9mK2LHYjCDYp9mE2KrYtdiv2YrYsSkgfAp8IGBhcHAudjYxLmNzc2AgfCDYp9mE2KrZhtiz2YrZgiDZiNin2YTYo9mE2YjYp9mGIHwKfCBgZml0LnY2MS5qc2AgfCDZhdmE2KfYodmF2Kkg2KfZhNi02KfYtNipIHwKfCBgcHJvajQudjUyLmpzYCB8INiq2K3ZiNmK2YQg2KfZhNil2K3Yr9in2KvZitin2KogfAp8IGBzdy5qc2AgfCDYp9mE2KrYtNi62YrZhCDYqNiv2YjZhiDYpdmG2KrYsdmG2KogKNin2YTZg9in2LQpIHwKfCBgbGVhZmxldC9gIHwg2YXZg9iq2KjYqSDYp9mE2K7Ysdin2YrYtyB8CnwgYG1hbmlmZXN0Lmpzb25gIHwg2KjZitin2YbYp9iqINin2YTYqti32KjZitmCINi52YTZiSDYp9mE2YXZiNio2KfZitmEIHwKfCBgaWNvbi0xOTIucG5nYCAvIGBpY29uLTUxMi5wbmdgIC8gYGF2YXRhci5qcGdgIC8gYG9nLWltYWdlLmpwZ2AgfCDYp9mE2LXZiNixINmI2KfZhNij2YrZgtmI2YbYp9iqIHwKCiMjINmF2YTYp9it2LjYqQoK2KfZhNio2YrYp9mG2KfYqiDYp9mE2YTZiiDYqNiq2LHYs9mF2YfYpyAo2KfZhNmF2LfYp9io2YIg2YjYp9mE2YXZiNin2LPZitixKSDYqNiq2KrYrtiy2YYg2YHZiiDZhdiq2LXZgditINin2YTZhdmI2KjYp9mK2YQg2YbZgdiz2YfYjCDZhdi0INi52YTZiSBHaXRIdWIuINin2LnZhdmEINiq2LXYr9mK2LEgKEV4cG9ydCkg2YPZhCDZgdiq2LHYqSDYudi02KfZhiDYqtit2KrZgdi4INio2YbYs9iu2KkuCg==
+# خريطة شبكة الصرف الصحي
+
+نسخة من برنامج رسم شبكة الصرف وحساب مناسيب المطابق والميول، مرفوعة على حساب GitHub بتاعك.
+
+الرابط: https://islamsurveyor04-star.github.io/sewer-map/
+
+## تعديل البرنامج من الموبايل
+
+1. افتح github.com من متصفح الموبايل وسجّل الدخول (تقدر تدخل بحساب جوجل islamsurveyor04@gmail.com).
+2. افتح الريبو `sewer-map`.
+3. اضغط على اسم الملف اللي عايز تعدّله (مثلاً `index.html` أو `app.v61.js`).
+4. اضغط علامة القلم ✏️ فوق يمين الملف.
+5. عدّل، وبعدها اضغط `Commit changes` (مرة واحدة، على `main`).
+6. استنى دقيقة، وبعدها اعمل تحديث للصفحة والبرنامج هيبقى بالتعديل الجديد. لو مظهرش، اقفل الصفحة وافتحها تاني (الكاش).
+
+## الملفات
+
+| الملف | وظيفته |
+|---|---|
+| `index.html` | شكل الصفحة والأزرار |
+| `app.v61.js` | كود البرنامج (الحسابات، المطابق، المواسير، التصدير) |
+| `app.v61.css` | التنسيق والألوان |
+| `fit.v61.js` | ملاءمة الشاشة |
+| `proj4.v52.js` | تحويل الإحداثيات |
+| `sw.js` | التشغيل بدون إنترنت (الكاش) |
+| `leaflet/` | مكتبة الخرايط |
+| `manifest.json` | بيانات التطبيق على الموبايل |
+| `icon-192.png` / `icon-512.png` / `avatar.jpg` / `og-image.jpg` | الصور والأيقونات |
+
+## ملاحظة
+
+البيانات اللي بترسمها (المطابق والمواسير) بتتخزن في متصفح الموبايل نفسه، مش على GitHub. اعمل تصدير (Export) كل فترة عشان تحتفظ بنسخة.
